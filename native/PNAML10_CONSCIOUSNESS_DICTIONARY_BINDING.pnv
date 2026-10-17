@@ -1,0 +1,14 @@
+PNV 1
+EPISTEMIC CHYBA
+MODE READ_ONLY
+# Exact dictionary source concept ID and typed relations, no reclassification.
+OP PNAML10.CD.CONCEPT SOURCE consciousness_dictionary_exact_concept_id
+OP PNAML10.CD.RELATION SOURCE consciousness_dictionary_typed_relational_occurrence
+OP PNAML10.CD.ROLE SOURCE consciousness_dictionary_declared_source_role
+OP PNAML10.CD.CONCEPT.IDENTITY IDENTITY PNAML10.CD.CONCEPT
+OP PNAML10.CD.MEANING COMPOSITION PNAML10.CD.CONCEPT.IDENTITY PNAML10.CD.RELATION PNAML10.CD.ROLE
+OP PNAML10.CD.TRANSPORT TRANSFORM PNAML10.CD.MEANING pncs_exact_semantic_content_to_phase_address
+ASSERT PNAML10.CD.CONCEPT.IDENTITY
+EMIT PNAML10.CD.TRANSPORT
+# CONTRACT dictionary phase similarities are not semantic equivalences.
+# CONTRACT no ontology mutation, affect inference, or concept/operator type changes.
